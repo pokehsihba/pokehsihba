@@ -23,7 +23,7 @@ I'm interested in Data Engineering, Data Analytics, and Data Science opportuniti
 
 ### Let's connect
 
-[LinkedIn](https://linkedin.com/in/abhishekyadav) · [Email](mailto:abhishekyadav7778@gmail.com)
+[LinkedIn](https://linkedin.com/in/abhishekyadav7778) · [Email](mailto:abhishekyadav7778@gmail.com)
 
 ## SQL portfolio
 
