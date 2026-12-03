@@ -1,30 +1,37 @@
-# Hi, I'm Abhishek Yadav 👋
+# Abhishek Yadav
 
-Former Systems Engineer at **Infosys**, with an **M.Sc. in Informatics from the University of Delhi**.
+**Data Engineering · SQL · Python · BigQuery**
 
-I'm building my career in **Data Engineering and Data Science**, with an interest in turning data into useful insights and practical solutions.
+I’m a former Systems Engineer at Infosys with four years of software development experience. My background in Java backend development and MySQL shapes how I approach data engineering, from writing SQL transformations to validating the data that goes into them.
 
-### My current focus
+## Featured project
 
-- Strengthening Python and SQL fundamentals
-- Practicing data cleaning, exploration, and analysis
-- Learning how data pipelines and machine learning workflows work
-- Building projects that demonstrate my progress
+### [SQL Portfolio — E-commerce Orders](./sql-practice/)
 
-### Background
+Eight hands-on SQL exercises built around an e-commerce orders dataset. The project includes sample data, problem statements, and reference solutions so you can run the queries and compare approaches.
 
-- **Infosys:** Systems Engineer | January 2022 – January 2026
-- **University of Delhi:** M.Sc. Informatics
-- **University of Delhi:** B.Sc. (Hons.) Computer Science
+## Technical skills
 
-### Opportunities
+| Area | Tools and languages |
+| --- | --- |
+| Databases and cloud warehousing | SQL, MySQL, BigQuery (Google Cloud) |
+| Programming | Python, Java |
+| Development tools | Git, Linux |
 
-I'm interested in Data Engineering, Data Analytics, and Data Science opportunities where I can contribute, learn, and grow.
+## Current focus
 
-### Let's connect
+- Writing SQL transformations and using Python to clean and validate data.
+- Practicing ETL and ELT workflows, from loading source data to preparing tables for reporting.
+- Building hands-on projects in BigQuery to practice data modeling and warehouse queries.
 
-[LinkedIn](https://linkedin.com/in/abhishekyadav7778) · [Email](mailto:abhishekyadav7778@gmail.com)
+## Experience and education
 
-## SQL portfolio
+- **Infosys** — Systems Engineer · January 2022 – January 2026
+- **University of Delhi** — M.Sc. in Informatics
+- **University of Delhi** — B.Sc. (Hons.) in Computer Science
 
-[SQL Practice - E-commerce Orders](./sql-practice/) has eight exercises with sample data and reference solutions.
+## Connect
+
+Open to Data Engineer opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/abhishekyadav7778/) · [Email](mailto:abhishekyadav7778@gmail.com)
