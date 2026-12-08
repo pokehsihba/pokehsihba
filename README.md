@@ -1,37 +1,46 @@
 # Abhishek Yadav
 
-**Data Engineering · SQL · Python · BigQuery**
+**Data Engineer · Ex-Infosys · ETL/ELT · Databricks · SQL · Python · PySpark**
 
-I’m a former Systems Engineer at Infosys with four years of software development experience. My background in Java backend development and MySQL shapes how I approach data engineering, from writing SQL transformations to validating the data that goes into them.
+**Immediate joiner** · Open to Data Engineer roles · [Connect on LinkedIn](https://www.linkedin.com/in/abhishekyadav7778/)
 
-## Featured project
+## Experience
 
-### [SQL Portfolio — E-commerce Orders](./sql-practice/)
+**System Engineer, Infosys** · January 2022 – January 2026
 
-Eight hands-on SQL exercises built around an e-commerce orders dataset. The project includes sample data, problem statements, and reference solutions so you can run the queries and compare approaches.
+- Built ETL pipelines that moved reporting data from legacy OLAP cubes and Excel workbooks into a Databricks lakehouse.
+- Moved business calculations into SQL views and stored procedures for Power BI and tuned recurring queries using partitioning and indexing.
+- Automated schema validation and production data quality checks with Python and SQL, with alerts for discrepancies.
+
+## Data engineering portfolio
+
+| Project | What I built |
+| --- | --- |
+| [SQL Practice Portfolio](https://github.com/pokehsihba/sql-practice-portfolio) | Eight exercises on an e-commerce orders dataset, with sample data and reference solutions. |
+| NYC Taxi Fare Analysis | A batch pipeline from Google Cloud Storage to BigQuery using Python and Mage. Modeled trips, time, location, and payment data for fare and tip analysis in Looker Studio. |
+| Stock Market Event Pipeline | Simulated a market feed with Kafka, consumed events in Python, stored JSON in Amazon S3, and queried prices with AWS Glue and Athena. |
+| Daily Twitter Data Extraction | Scheduled an Apache Airflow DAG to export post text, timestamps, and engagement counts to CSV using Python, with retries for failed runs. |
 
 ## Technical skills
 
-| Area | Tools and languages |
-| --- | --- |
-| Databases and cloud warehousing | SQL, MySQL, BigQuery (Google Cloud) |
-| Programming | Python, Java |
-| Development tools | Git, Linux |
+- **Languages** · SQL, Python, PySpark, Java
+- **Data platforms** · Databricks, BigQuery, MySQL
+- **Pipelines and streaming** · ETL/ELT, Apache Airflow, Apache Kafka, Mage
+- **Cloud and reporting** · Google Cloud Storage, Amazon S3, AWS Glue, Athena, Power BI, Looker Studio
+- **Development tools** · Git, Linux
 
-## Current focus
+## Google Cloud credentials
 
-- Writing SQL transformations and using Python to clean and validate data.
-- Practicing ETL and ELT workflows, from loading source data to preparing tables for reporting.
-- Building hands-on projects in BigQuery to practice data modeling and warehouse queries.
+- Associate Cloud Engineer
+- BigQuery
+- BigQuery ML
 
-## Experience and education
+## Education
 
-- **Infosys** — Systems Engineer · January 2022 – January 2026
-- **University of Delhi** — M.Sc. in Informatics
-- **University of Delhi** — B.Sc. (Hons.) in Computer Science
+- **Master's in Informatics** · Institute of Informatics and Communication, University of Delhi · 2018–2020
+- **Bachelor's in Computer Science** · Shaheed Sukhdev College of Business Studies, University of Delhi · 2015–2018
+- **Web Admin** · Institute of Informatics and Communication · January 2019 – October 2020
 
-## Connect
-
-Open to Data Engineer opportunities.
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/abhishekyadav7778/) · [Email](mailto:abhishekyadav7778@gmail.com)
