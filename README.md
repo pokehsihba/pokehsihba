@@ -16,7 +16,6 @@
 
 | Project | What I built |
 | --- | --- |
-| [SQL Practice Portfolio](https://github.com/pokehsihba/sql-practice-portfolio) | Eight exercises on an e-commerce orders dataset, with sample data and reference solutions. |
 | NYC Taxi Fare Analysis | A batch pipeline from Google Cloud Storage to BigQuery using Python and Mage. Modeled trips, time, location, and payment data for fare and tip analysis in Looker Studio. |
 | Stock Market Event Pipeline | Simulated a market feed with Kafka, consumed events in Python, stored JSON in Amazon S3, and queried prices with AWS Glue and Athena. |
 | Daily Twitter Data Extraction | Scheduled an Apache Airflow DAG to export post text, timestamps, and engagement counts to CSV using Python, with retries for failed runs. |
